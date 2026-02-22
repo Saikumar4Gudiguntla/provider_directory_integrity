@@ -1,21 +1,72 @@
-# provider_directory_integrity
+# Provider Directory Data Integrity & Remediation Framework (CMS NPPES)
 
-## Overview
-Professional project built in Health Informatics / Data Engineering / Agentic AI domain.
+**One-line value:** Rule-based integrity scoring system that detects and prioritizes provider directory data quality issues at national scale.  
+**Domain:** Health Informatics / Data Quality / Provider Operations  
+**Status:** Operational Analytics Prototype ✅
 
-## What This Project Does
-- Implements real-world data workflows
-- Demonstrates backend logic, analytics, or AI automation
-- Built as proof-of-work portfolio project
+---
+
+## Why this exists (Impact)
+
+Inaccurate provider directory data affects:
+- Patient access
+- Referral workflows
+- Network adequacy compliance
+
+This project builds a scalable framework to detect and prioritize directory issues using explainable healthcare rules.
+
+---
+
+## What it does
+
+- ✅ Runs data quality rules across ~9.3M provider records
+- ✅ Identifies missing contact info, invalid ZIP/state formats, taxonomy gaps
+- ✅ Generates integrity scores (GREEN / YELLOW / RED)
+- ✅ Creates ops-ready remediation worklists
+
+---
+
+## Architecture (High Level)
+
+CMS NPPES Data → Rule Engine → Integrity Scoring  
+→ Severity Classification → Remediation Worklists
+
+---
 
 ## Tech Stack
-Python • FastAPI • Data Engineering • Healthcare Analytics
 
-## How to Run
-```bash
-pip install -r requirements.txt
-python main.py
-```
+- SQL (DuckDB)
+- Python orchestration
+- CSV operational outputs
 
-## Notes
-This repository showcases real project structure and engineering workflow.
+---
+
+## Analytics Logic
+
+- Rule-based validation
+- Provider-level aggregation
+- Severity classification (HIGH / MED)
+- Geo-aware filtering to reduce false positives
+
+---
+
+## Outputs
+
+- Provider Integrity Scorecard
+- Remediation Worklists
+- Data Quality Rule Catalog
+- Audit-ready run metadata
+
+---
+
+## Healthcare Impact
+
+- Prioritizes high-risk directory records
+- Supports compliance and credentialing teams
+- Improves trust in provider data ecosystems
+
+---
+
+## Author Perspective
+
+Designed to simulate real healthcare directory operations where explainability, governance, and operational usability matter more than complex modeling.
